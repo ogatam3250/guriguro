@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+
+    <!-- ogp -->
+    <!-- fanicon apple-touch-icon -->
+    <link rel="shortcut icon" href="assets/images/logoicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="assets/images/android-chrome-256x256.png">
+
+
+    <title>｢ぐりぐろ｣について | ぐりぐろ</title>
+
+    <!-- web font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&display=swap"
+        rel="stylesheet">
+
+
+    <!-- css -->
+    <link rel="stylesheet" href="slick/slick.css">
+    <link rel="stylesheet" href="slick/slick-theme.css">
+    <link rel="stylesheet" href="assets/css/destyle.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+
+</head>
+
+<body>
+    <div id="container" class="container">
+         <header class="header">
+            <div class="header__box">
+                <h1 class="header__topic"><a href="index.html"><img class="header__topic-img"
+                            src="assets/images/logoicon.png" alt="#"></a></h1>
+                <!-- .header__btn -->
+                <div class="header__btn">
+                    <button><img class="header__btn--mainmenu" src="assets/images/mainmenu.png" alt=""></button>
+                    <button><img class="header__btn--products" src="assets/images/productsbtn.png" alt=""></button>
+                </div>
+                 <ul class="nav__listPc">
+                    <li class="nav__itemPc">
+                        <a class="nav__itemPc__b" href="index.html">トップページ</a><a class="nav__itemPc__a" href="index.html">TOP</a>
+                    </li>
+                    <li class="nav__itemPc">
+                        <a class="nav__itemPc__b" href="products.html">商品一覧</a><a class="nav__itemPc__a" href="products.html">PURODUCTS</a>
+                    </li>
+                    <li class="nav__itemPc">
+                        <a class="nav__itemPc__b" href="#">生産者について</a><a class="nav__itemPc__a" href="#">PRODUCERS</a>
+                    </li>
+                    <li class="nav__itemPc">
+                        <a class="nav__itemPc__b now" href="about.html">｢ぐりぐろ｣とは</a><a class="nav__itemPc__a" href="about.html">ABOUT</a>
+                    </li>
+                    <li class="nav__itemPc">
+                        <a class="nav__itemPc__b" href="#">お問い合わせ</a><a class="nav__itemPc__a" href="#">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+            <nav class="nav">
+                <div class="nav__imgpc">
+                    <img src="assets/images/navimg1.png" alt="">
+                </div>
+                <div class="nav__boxpc">
+                    <div class="nav__header">
+                        <button class="nav__logo"><img class="nav__logo" src="assets/images/whitelogoicon.png"
+                                alt=""></button>
+                        <button class="nav__btn"><img class="nav__btn" src="assets/images/close.png" alt=""></button>
+                    </div>
+
+                    <div class="nav__menupc">
+                        <ul class="nav__list--menu">
+
+                            <li class="nav__item">
+                                <a href="index.html">
+                                    <div>トップページ</div>
+                                    <div class="nav__itemdeco">TOP</div>
+                                </a>
+                            </li>
+
+                            <li class="nav__item pc">
+                                <div class="nav__accordion">
+                                    <div class="nav__pruducts">
+                                        <a href="products.html">
+                                            <div>
+                                                <div>商品一覧</div>
+                                                <div class="nav__itemdeco">PURODUCTS</div>
+                                            </div>
+                                        </a>
+                                        <div class="plus"></div>
+                                    </div>
+                                    <div class="nav__pruductsmenu">
+                                        <div class="nav__pruductsmenuflex">
+                                            <div class="nav__pruductsmenubox">
+                                                <div class="nav__pruductsmenu--title">ー商品から探す</div>
+                                                <ul class="nav__pruductsmenu--itembox">
+                                                    <li>　全て</li>
+                                                    <li>　果物</li>
+                                                    <li>　ギフト商品</li>
+                                                    <li>　山形里芋</li>
+                                                    <li>　ジュース</li>
+                                                    <li>　ハヤシソース</li>
+                                                    <li>　チーズケーキ</li>
+                                                </ul>
+                                            </div>
+                                            <div class="nav__pruductsmenubox">
+                                                <div class="nav__pruductsmenu--title">ー生産者から探す</div>
+                                                <ul class="nav__pruductsmenu--itembox">
+                                                    <li>　山形農縁</li>
+                                                    <li>　辻ファーム</li>
+                                                    <li>　株式会社COWS</li>
+                                                    <li>　大栄ファーム</li>
+                                                    <li>　yuzuki</li>
+                                                    <li>　cafe nOmado</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="nav__item"><a href="#">
+                                    <div>生産者について</div>
+                                    <div class="nav__itemdeco">PRODUCERS</div>
+                                </a></li>
+                            <li class="nav__item"><a href="about.html">
+                                    <div>｢ぐりぐろ｣とは
+                                    </div>
+                                    <div class="nav__itemdeco">ABOUT</div>
+                                </a></li>
+                            <li class="nav__item"><a href="#">
+                                    <div>お問い合わせ</div>
+                                    <div class="nav__itemdeco">CONTACT</div>
+                            </a></li>
+                            
+                        </ul>
+                        <ul class="nav__list--menupc">
+                            <li class="nav__item pcban">
+                                <div class="nav__accordion">
+                                    <div class="nav__pruducts">
+                                        <a href="products.html">
+                                            <div>
+                                                <div>商品一覧</div>
+                                                <div class="nav__itemdeco">PURODUCTS</div>
+                                            </div>
+                                        </a>
+                                        <div class="plus"></div>
+                                    </div>
+                                    <div class="nav__pruductsmenu">
+                                        <div class="nav__pruductsmenuflex">
+                                            <div class="nav__pruductsmenubox">
+                                                <div class="nav__pruductsmenu--title">ー商品から探す</div>
+                                                <ul class="nav__pruductsmenu--itembox">
+                                                    <li>　全て</li>
+                                                    <li>　果物</li>
+                                                    <li>　ギフト商品</li>
+                                                    <li>　山形里芋</li>
+                                                    <li>　ジュース</li>
+                                                    <li>　ハヤシソース</li>
+                                                    <li>　チーズケーキ</li>
+                                                </ul>
+                                            </div>
+                                            <div class="nav__pruductsmenubox">
+                                                <div class="nav__pruductsmenu--title">ー生産者から探す</div>
+                                                <ul class="nav__pruductsmenu--itembox">
+                                                    <li>　山形農縁</li>
+                                                    <li>　辻ファーム</li>
+                                                    <li>　株式会社COWS</li>
+                                                    <li>　大栄ファーム</li>
+                                                    <li>　yuzuki</li>
+                                                    <li>　cafe nOmado</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <ul class="nav__list--privacypolicy">
+                        <li class="nav__list--privacypolicy_item">ープライバシーポリシー</li>
+                        <li class="nav__list--privacypolicy_item">ー特定商取引法に基づく表記</li>
+                    </ul>
+                    <div class="sns_btn">
+                        <a class="sns_btn_item" href="#"><img class="sns_logo" src="assets/images/line.png" alt=""></a>
+                        <a class="sns_btn_item" href="#"><img class="sns_logo" src="assets/images/Instagram.png"
+                                alt=""></a>
+                        <a class="sns_btn_item" href="#"><img class="sns_logo" src="assets/images/whitex.png" alt=""></a>
+                        <a class="sns_btn_item" href="#"><img class="sns_logo" src="assets/images/facebook.png"
+                                alt=""></a>
+                    </div>
+                </div>
+
+            </nav>
+    </header>
+        <main class="main">
+            <article class="article">
+                <header class="article__header">
+                    <div class="container__header">
+                        <div class="container__headerbox">
+                            <div class="mainVisual__textbox">
+                                <div class="mainVisual__text">
+                                    <h2 class="gurigurotoha">「ぐりぐろ」　とは、</h2>
+                                </div>
+                            </div>
+                            <div class="mainVisual__textbox--show">
+                                <div class="mainVisual__text--show">
+                                    <h2>｢<span class="margintext">　</span>ぐ<span class="margintext">　</span>り<span class="margintext">　</span>ぐ<span class="margintext">　</span>ろ<span class="margintext">　</span>｣<span class="margintext">　</span>と<span class="margintext">　</span>は</h2>
+                                </div>
+                                
+                            </div>
+                        </div>
+                         <div class="mainvisual_box">
+                        <div class="fade-img">
+                            <img class="mainvisual1" src="assets/images/sliderimg2.png" alt="">
+                            <img class="mainvisual1" src="assets/images/sliderimg8.png" alt="">
+                            <img class="mainvisual1 ab" src="assets/images/sliderimg9 1 (1).png" alt="">
+                        </div>
+                        <div class="gasagasa">
+                            <img class="gasagasaup" src="assets/images/gasagasaup.png" alt="">
+                            <img class="gasagasadown" src="assets/images/gasagasadown.png" alt="">
+                        </div>
+                    </div>
+                    </div>
+                </header>
+                <section class="about">
+
+                    <div class="about__textboxpc">
+                        <div class="about__textbox">
+                            <div class="about__textitem">
+                                <h3 class="about__text"><span class="about__text--red">東</span>日本の若手農家と繋がり、</h3>
+                                <p class="about__text">安心・信頼の食品をお届けする</p>
+                                <p class="about__text"><span class="about__text--bold">通販サービスです。</span></p>
+                                <div class="margin">
+                                    <p class="about__text">日々の団らんや大切な人への</p>
+                                </div>
+                                <p class="about__text">贈り物にふさわしい</p>
+                                <p class="about__text">安心・高品質なギフトを厳選</p>
+                                <p class="about__text">東北の旬の味わいを、</p>
+                                <p class="about__text"><span class="about__text--bold">産地から丁寧に発送しています。</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sectiongasagasa">
+                        <img class="sectiongasagasaimg" src="assets/images/gasagasabaige.png" alt="">
+                    </div>
+
+                <div class="about__contentspc">
+                        <div class="about__contents">
+                            <div class="greencirclebox">
+                                <img class="greencircle" src="assets/images/greencircle.png" alt="">
+                            </div>
+                            <div class="about__topic">
+                                <div class="about__counts">1</div>
+                                <div class="about__countstext">生産者の「想い」を <br><span class="pcblank">　</span>産地直送します</div>
+                            </div>
+                                <div class="about__box">
+                                    <div class="aboutimg">
+                                        <img class="aboutimg" src="assets/images/aboutimg1.png" alt="">
+                                    </div>
+                                    <div class="aboutcontents__textbox">
+                                        <div class="about__textitem">
+                                            <h3 class="about__text"><span class="about__text--red">顔</span>を見える関係を大切にして</h3>
+                                            <p class="about__text">います。</p>
+                                            <p class="about__text">「今年の出来はどうか」</p>
+                                            <p class="about__text">「一番おいしい時期はどうか」</p>
+                                            <p class="about__text">など、<span class="about__text--bold">細やかな情報を共有</span>し合い</p>
+                                            <div class="margin">
+                                                <p class="about__text">お客様に</p>
+                                            </div>
+                                            <p class="about__text"><span class="about__text--bold">「本当に美味しい瞬間」を</span></p>
+                                            <p class="about__text"><span class="about__text--bold">お届けすることを心がけています。</span></p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                        </div>
+
+                    <div class="about__contents">
+                        <div class="greencirclebox">
+                            <img class="greencircle" src="assets/images/greencircle.png" alt="">
+                        </div>
+                        <div class="about__topic">
+                            <div class="about__counts">2</div>
+                            <div class="about__countstext">学校給食への取り組み<br><span class="pcblank">　</span>子ども達に本物の味を</div>
+                        </div>
+                        <div class="about__box">
+                            <div class="aboutimg">
+                                <img class="aboutimg" src="assets/images/aboutimg2.png" alt="">
+                            </div>
+                            <div class="aboutcontents__textbox">
+                                <div class="about__textitem">
+                                    <h3 class="about__text"><span class="about__text--red">地</span>元・東北産の新鮮な食材を、</h3>
+                                    <p class="about__text">学校給食向けに卸売販売しています。</p>
+                                    <p class="about__text">毎日の食事で大切なのは</p>
+                                    <p class="about__text"><span class="about__text--bold">「安心して食べられること」</span>と</p>
+                                    <p class="about__text"><span class="about__text--bold">「自然な甘さや食感を知ること」</span></p>
+                                    <div class="margin">
+                                        <p class="about__text">子どもたちが旬の味覚を通じて</p>
+                                    </div>
+                                    <p class="about__text">食の大切さを学べるよう、</p>
+                                    <p class="about__text">信頼できる農家さんの食材を</p>
+                                    <p class="about__text">厳選してお届けしています。</p>
+
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+
+                        <div class="about__contents">
+                            <div class="greencirclebox">
+                                <img class="greencircle" src="assets/images/greencircle.png" alt="">
+                            </div>
+                            <div class="about__topic">
+                                <div class="about__counts">3</div>
+                                <div class="about__countstext">催事出店で直接<br><span class="pcblank">　</span>旬の果物の魅力をお届け</div>
+                            </div>
+                            <div class="about__box">
+                                    <div class="aboutimg">
+                                        <img class="aboutimg" src="assets/images/aboutimg3.png" alt="">
+                                    </div>
+                                    <div class="aboutcontents__textbox">
+                                        <div class="about__textitem">
+                                            <h3 class="about__text"><span class="about__text--red">東</span>京や宮城を中心に</h3>
+                                            <p class="about__text">催事出店を行なっています。</p>
+                                            <p class="about__text">実際に商品を見て味わう機会は、</p>
+                                            <p class="about__text">オンラインにはない</p>
+                                            <p class="about__text"><span class="about__text--bold">「リアルな信頼構築の場」</span>です。</p>
+                                            <div class="margin">
+                                                <p class="about__text">催事では、果物の試食も行い、</p>
+                                            </div>
+                                            <p class="about__text"><span class="about__text--bold">「こんなに甘いんだ」</span></p>
+                                            <p class="about__text"><span class="about__text--bold">「これは贈り物にしたい」</span>といった</p>
+                                            <p class="about__text">お声を多くいただいています。</p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                        </div>
+
+                    </div>
+                </section>
+                <div class="sectiongasagasa">
+                    <img class="sectiongasagasaimg" src="assets/images/gasagasabaige.png" alt="">
+                </div>
+
+
+                
+            <!-- 生産者について -->
+            <section class="producers">
+                <div class="producers__flex">
+                    <div class="producers__title">
+                        <h3>生<span class="margintexta">　</span>産<span class="margintexta">　</span>者<span class="margintexta">　</span>に<span class="margintexta">　</span>つ<span class="margintexta">　</span>い<span class="margintexta">　</span>て<span class="margintexta">　</span></h3>
+                    </div>
+
+                    <div class="producers__textbox">
+                        <p class="producers__text"><span class="about__text--red">ぐ</span>りぐろが信頼する</p>
+                        <p class="producers__text">山形・宮城・新潟の生産者の方々を</p>
+                        <p class="producers__text">ご紹介いたします。</p>
+                    </div>
+
+                    <div class="prefecture__box">
+                        <div class="japanimgbox">
+                            <img class="japanimg" src="assets/images/japansp.png" alt="">
+                            <img class="japanimgpc" src="assets/images/japanpc.png" alt="">
+                        </div>
+                        <div class="prefecture__text">
+                            <div class="prefecture__yamagata">山形県</div>
+                            <div class="prefecture__name">
+                                <div>山形農縁</div>
+                                <div>辻ファーム</div>
+                                <div>株式会社cows</div>
+                            </div>
+                            <div class="prefecture__miyagi">宮城県</div>
+                            <div class="prefecture__name">
+                                <div>大栄ファーム</div>
+                                <div>yuzuki</div>
+                            </div>
+                            <div class="prefecture__niigata">新潟</div>
+                            <div class="prefecture__name">
+                                <div>cafe nOmado</div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <ul class="producers__list">
+                    <li class="producers__item">
+                        <a class="producers__item" href="#">
+                            <img class="producers__item--img" src="assets/images/yamagataintroduction.png" alt="">
+                            <div class="producers__itembox">
+                                <div class="producers__itemname">
+                                    <div class="address">山形県東根市</div>
+                                    <div class="nametext">山形農縁</div>
+                                </div>
+                                <div class="producers__button"></div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="producers__item">
+                        <a class="producers__item" href="#">
+                            <img class="producers__item--img" src="assets/images/tuziintroduction.png" alt="">
+                            <div class="producers__itembox">
+                                <div class="producers__itemname">
+                                    <div class="address">山形県鶴岡市</div>
+                                    <div class="nametext">辻ファーム</div>
+                                </div>
+                                <div class="producers__button"></div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="producers__item">
+                        <a class="producers__item" href="#">
+                            <img class="producers__item--img" src="assets/images/cowsintroduction.png" alt="">
+                            <div class="producers__itembox">
+                                <div class="producers__itemname">
+                                    <div class="address">山形県天童市</div>
+                                    <div class="nametext">株式会社cows</div>
+                                </div>
+                                <div class="producers__button"></div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="producers__item">
+                        <a class="producers__item" href="#">
+                            <img class="producers__item--img" src="assets/images/yuzukiintroduction.png" alt="">
+                            <div class="producers__itembox">
+                                <div class="producers__itemname">
+                                    <div class="address">宮城県仙台市</div>
+                                    <div class="nametext">yuzuki</div>
+                                </div>
+                                <div class="producers__button"></div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="producers__item">
+                        <a class="producers__item" href="#">
+                            <img class="producers__item--img" src="assets/images/daieiintroduction.png" alt="">
+                            <div class="producers__itembox">
+                                <div class="producers__itemname">
+                                    <div class="address">宮城県亘理郡</div>
+                                    <div class="nametext">大栄ファーム</div>
+                                </div>
+                                <div class="producers__button"></div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="producers__item">
+                        <a class="producers__item" href="#">
+                            <img class="producers__item--img" src="assets/images/cafeintroduction.png" alt="">
+                            <div class="producers__itembox">
+                                <div class="producers__itemname">
+                                    <div class="address">新潟県新潟市</div>
+                                    <div class="nametext">cafe nOmado</div>
+                                </div>
+                                <div class="producers__button"></div>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+                </section>
+
+                <div class="sectiongasagasa">
+                    <img class="sectiongasagasaimg" src="assets/images/gasagasabaige.png" alt="">
+                </div>
+
+ <!--  バナー　-->
+            <section class="banner">
+                <a class="banner__LINE" href="#">
+                    <img class="banner__LINE" src="assets/images/bannerline.png" alt="">
+                </a>
+
+                <a class="banner__gift" href="#">
+
+                    <img class="banner__gift" src="assets/images/bannergift.png" alt="">
+
+            
+                </a>
+            </section>
+            
+    </article>
+    </main>
+       <footer class="footer">
+        <section class="footer__group">
+            <div class="footer__title">
+                <h3><img class="footer__logo" src="assets/images/logoicon.png" alt=""></h3>
+            </div>
+            <div class="sns__box">
+                <div class="snstext__box">
+                    <img class="snstext__item" src="assets/images/snstextleft.png" alt="">
+                    <div class="snstext">最新情報をお届けしています。<br class="spbr">ぜひフォローしてください！</div>
+                    <img class="snstext__item" src="assets/images/snstextright.png" alt="">
+                </div>
+                <div class="sns_btn--footer">
+                    <a class="sns_btn_item--footer" href="#"><img class="sns_logo" src="assets/images/line.png"
+                            alt=""></a>
+                    <a class="sns_btn_item--footer" href="#"><img class="sns_logo" src="assets/images/Instagram.png"
+                            alt=""></a>
+                    <a class="sns_btn_item--footer" href="#"><img class="sns_logo" src="assets/images/logo-black.png"
+                            alt=""></a>
+                    <a class="sns_btn_item--footer" href="#"><img class="sns_logo" src="assets/images/facebook.png"
+                            alt=""></a>
+                </div>
+            </div>
+            <ul class="nav__list--menu--footer">
+                <li class="nav__item--footer"><a class="nav__item--footer" href="index.html">ー　トップページ</a></li>
+                <li class="nav__item--footer"><a class="nav__item--footer" href="products.html">ー　商品一覧</a></li>
+                <li class="nav__item--footer"><a class="nav__item--footer" href="#">ー　生産者について</a></li>
+                <li class="nav__item--footer"><a class="nav__item--footer" href="about.html">ー　｢ぐりぐろ｣とは</a></li>
+                <li class="nav__item--footer"><a class="nav__item--footer" href="#">ー　お問い合わせ</a></li>
+            </ul>
+
+            <div class="privacy">
+                <div class="privacy__item1">プライバシーポリシー</div>
+                <div class="privacy__item2">特定商取引法に基づく表記</div>
+            </div>
+
+            <p class="copy"><small>&copy; ぐりぐろ　GREEN GROCERY</small></p>
+
+
+
+
+
+
+        </section>
+    </footer>
+
+
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="slick/slick.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+
+</html>
